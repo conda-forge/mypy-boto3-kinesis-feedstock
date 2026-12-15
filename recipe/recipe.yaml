@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: mypy-boto3-kinesis
-  version: 1.44.5
+  version: "1.45.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/mypy_boto3_kinesis-${{ version }}.tar.gz
-  sha256: 52ea09c795347c954bbcc5c583be796a1d0c146c5d4b3d290fdb895d7b3ee98a
+  sha256: acb3ecc177cd9363d5bf01f611480c462df8412f4ce354c576b8a6f3ba52c0a3
 
 build:
   number: 0
